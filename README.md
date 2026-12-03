@@ -2,7 +2,7 @@
 
 **QA Engineer moving into test automation.** I work in software testing day to day and build UI test automation with Java, Selenium and TestNG, run in CI with GitHub Actions and reported with Allure.
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 ### [the-internet-ui-automation](https://github.com/tenev89/the-internet-ui-automation)
 
@@ -15,6 +15,18 @@ UI test automation framework for [the-internet.herokuapp.com](https://the-intern
 - **Covers:** authentication, dynamic loading, JavaScript alerts, multiple windows, file upload, table sorting, nested frames
 - **CI:** GitHub Actions runs the tests in headless Chrome on every push and publishes the report
 - 📊 **[Live Allure report](https://tenev89.github.io/the-internet-ui-automation/)**
+
+### [books-to-scrape-ui-automation](https://github.com/tenev89/books-to-scrape-ui-automation)
+
+[![UI Tests](https://github.com/tenev89/books-to-scrape-ui-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/tenev89/books-to-scrape-ui-automation/actions/workflows/tests.yml)
+
+UI test automation for the demo bookstore [books.toscrape.com](https://books.toscrape.com/).
+
+- **Stack:** Java 17, Selenium 4, TestNG, Maven, Allure, Logback
+- **Design:** Page Object Model with reusable page components (category sidebar, pagination), TestNG suite file
+- **Covers:** home page, category navigation, book pages, pagination (including the last page), prices, product information
+- **CI:** GitHub Actions runs the tests in headless Chrome on every push and publishes the report
+- 📊 **[Live Allure report](https://tenev89.github.io/books-to-scrape-ui-automation/)**
 
 ## 📂 Other work
 

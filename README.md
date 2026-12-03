@@ -1,6 +1,6 @@
 # Hi, I'm Toncho 👋
 
-**QA Engineer working in test automation.** On a commercial project I built web and mobile test automation with AI-assisted development (the BMAD Method and prompt engineering), using WebdriverIO, Appium and Xcode. In my own projects below I build UI test automation with Java, Selenium and TestNG, run in CI with GitHub Actions and reported with Allure.
+**QA Engineer working in test automation.** On a commercial project I built web and mobile test automation with AI-assisted development (the BMAD Method and prompt engineering), using WebdriverIO, Appium and Xcode. In my own projects below I build UI test automation with Java, Selenium and TestNG and API tests with Postman and Newman, all run in CI with GitHub Actions and published as live test reports.
 
 ## 🚀 Featured projects
 
@@ -28,6 +28,17 @@ UI test automation for the demo bookstore [books.toscrape.com](https://books.tos
 - **CI:** GitHub Actions runs the tests in headless Chrome on every push and publishes the report
 - 📊 **[Live Allure report](https://tenev89.github.io/books-to-scrape-ui-automation/)**
 
+### [api-testing-postman](https://github.com/tenev89/api-testing-postman)
+
+[![API Tests](https://github.com/tenev89/api-testing-postman/actions/workflows/api-tests.yml/badge.svg)](https://github.com/tenev89/api-testing-postman/actions/workflows/api-tests.yml)
+
+API test automation with Postman collections, run by Newman.
+
+- **APIs:** Trello (board, list and card workflow) and Simple Grocery Store (products, cart, authentication, orders)
+- **Techniques:** request chaining, bearer token authentication, dynamic test data in pre-request scripts, negative tests (401, 404, 409), checks that each change really happened
+- **CI:** GitHub Actions runs the collections on every push and every week, and publishes HTML reports
+- 📊 **[Latest test reports](https://tenev89.github.io/api-testing-postman/)**
+
 ## 📂 Other work
 
 | Repository | What it shows |
@@ -50,7 +61,8 @@ UI test automation for the demo bookstore [books.toscrape.com](https://books.tos
 | **Mobile automation** | Appium, WebdriverIO, Xcode |
 | **AI-assisted testing** | BMAD Method, prompt engineering, AI-generated test automation |
 | **CI/CD** | GitHub Actions, Git |
-| **API & performance** | Postman, JMeter |
+| **API testing** | Postman (collections, scripts, environments), Newman |
+| **Performance** | JMeter |
 | **Data** | SQL, Metabase |
 | **Test management** | Jira, TestRail |
 | **Testing practice** | Test case design and execution, bug reporting, Agile / Scrum |

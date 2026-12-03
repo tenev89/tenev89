@@ -1,0 +1,19 @@
+README.md
+  s_966b7cf67a2f0c::t_30e12d41c51f39 3,38-43,48-49,59-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dbf763866547617758cba9ae8a97976abb8d4223",
+  "prompts": {},
+  "sessions": {
+    "s_966b7cf67a2f0c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9bbfe618-9c48-421c-ba63-1dcc68834638",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Toncho Tenev <142799624+tenev89@users.noreply.github.com>"
+    }
+  }
+}

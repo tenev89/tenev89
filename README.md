@@ -21,7 +21,7 @@ UI test automation framework for [the-internet.herokuapp.com](https://the-intern
 | Repository | What it shows |
 |---|---|
 | [edu-ai-challenge-2025](https://github.com/tenev89/edu-ai-challenge-2025) | AI-assisted development tasks in JavaScript and Python: unit tests, coverage reports, refactoring |
-| [SQL](https://github.com/tenev89/SQL) | SQL queries: joins, subqueries, aggregate functions |
+| [SQL](https://github.com/tenev89/SQL) | Data-quality checks for testing (duplicates, orphan records, mismatched totals, invalid values) and SQL practice: joins, subqueries, aggregate functions |
 
 ## 🛠️ Skills
 

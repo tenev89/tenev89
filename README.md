@@ -1,6 +1,6 @@
 # Hi, I'm Toncho 👋
 
-**QA Engineer working in test automation.** On a commercial project I automated web and mobile tests with WebdriverIO, Appium and Xcode. In my own projects below I build UI test automation with Java, Selenium and TestNG, run in CI with GitHub Actions and reported with Allure.
+**QA Engineer working in test automation.** On a commercial project I built web and mobile test automation with AI-assisted development (the BMAD Method and prompt engineering), using WebdriverIO, Appium and Xcode. In my own projects below I build UI test automation with Java, Selenium and TestNG, run in CI with GitHub Actions and reported with Allure.
 
 ## 🚀 Featured projects
 
@@ -39,6 +39,7 @@ UI test automation for the demo bookstore [books.toscrape.com](https://books.tos
 
 **Web and mobile test automation** on a company project (the code is confidential, so it isn't on GitHub):
 - Automated tests for both the web and the mobile app
+- Built the automation with AI: the **BMAD Method** (AI-driven agile development) together with my own prompts and prompt-engineering techniques
 - Tools: **WebdriverIO**, **Appium** and **Xcode**
 
 ## 🛠️ Skills
@@ -47,6 +48,7 @@ UI test automation for the demo bookstore [books.toscrape.com](https://books.tos
 |---|---|
 | **Web automation** | Java, Selenium WebDriver, TestNG, Maven, Allure, WebdriverIO |
 | **Mobile automation** | Appium, WebdriverIO, Xcode |
+| **AI-assisted testing** | BMAD Method, prompt engineering, AI-generated test automation |
 | **CI/CD** | GitHub Actions, Git |
 | **API & performance** | Postman, JMeter |
 | **Data** | SQL, Metabase |

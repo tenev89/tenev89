@@ -1,6 +1,6 @@
 # Hi, I'm Toncho 👋
 
-**QA Engineer moving into test automation.** I work in software testing day to day and build UI test automation with Java, Selenium and TestNG, run in CI with GitHub Actions and reported with Allure.
+**QA Engineer working in test automation.** On a commercial project I automated web and mobile tests with WebdriverIO, Appium and Xcode. In my own projects below I build UI test automation with Java, Selenium and TestNG, run in CI with GitHub Actions and reported with Allure.
 
 ## 🚀 Featured projects
 
@@ -35,11 +35,18 @@ UI test automation for the demo bookstore [books.toscrape.com](https://books.tos
 | [edu-ai-challenge-2025](https://github.com/tenev89/edu-ai-challenge-2025) | AI-assisted development tasks in JavaScript and Python: unit tests, coverage reports, refactoring |
 | [SQL](https://github.com/tenev89/SQL) | Data-quality checks for testing (duplicates, orphan records, mismatched totals, invalid values) and SQL practice: joins, subqueries, aggregate functions |
 
+## 💼 Commercial experience
+
+**Web and mobile test automation** on a company project (the code is confidential, so it isn't on GitHub):
+- Automated tests for both the web and the mobile app
+- Tools: **WebdriverIO**, **Appium** and **Xcode**
+
 ## 🛠️ Skills
 
 | Area | Tools |
 |---|---|
-| **Test automation** | Java, Selenium WebDriver, TestNG, Maven, Allure |
+| **Web automation** | Java, Selenium WebDriver, TestNG, Maven, Allure, WebdriverIO |
+| **Mobile automation** | Appium, WebdriverIO, Xcode |
 | **CI/CD** | GitHub Actions, Git |
 | **API & performance** | Postman, JMeter |
 | **Data** | SQL, Metabase |
@@ -48,6 +55,9 @@ UI test automation for the demo bookstore [books.toscrape.com](https://books.tos
 | **Other** | Chrome DevTools, Eppo, HTML & CSS |
 
 ## 🎓 Education
+
+**Automated Testing with Java and Selenium (Foundation Level), Pragmatic IT Learning & Outsourcing Center**
+- Test automation with Java and Selenium WebDriver
 
 **Quality Assurance Engineer, JQA Academy Group**
 - Fundamentals of quality assurance
